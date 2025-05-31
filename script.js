@@ -13,6 +13,8 @@ function displayTime(){
     let mRotation = 6*mm;
     let sRotation = 6*ss;
 
+    console.log('first')
+
     hr.style.transform = `rotate(${hRotation}deg)`;
     min.style.transform = `rotate(${mRotation}deg)`;
     sec.style.transform = `rotate(${sRotation}deg)`;
